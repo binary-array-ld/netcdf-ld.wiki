@@ -1,8 +1,13 @@
 If I had netCDF-LD… 
+
 1. If I had netCDF-LD… I could create a metadata graph for that file, and use the location that I publish for that file as the root of that graph. 
+
 1. If I had netCDF-LD… I could connect my netCDF file with my metadata collection. 
+
 1. If I had netCDF-LD… this would provide the ability to link my netCDF file via RDF with other references, e.g. keyword vocabulary, events in time and space (like a hurricane), features 
+
 1. If I had netCDF-LD… I could join up my data with other datasets more confidently
+
 1. If I had netCDF-LD… I could request all data associated with a named geographic area (e.g. “north-east Atlantic Ocean”)
 
 
