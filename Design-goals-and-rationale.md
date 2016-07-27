@@ -12,5 +12,5 @@ netCDF-LD borrows and adopts *-LD patterns already established for extending exi
 * Support more effective data discovery and integration across systems
 * Provides opportunities for reuse of netCDF data more widely
 
-netCDF-LD also aims to enable consistency checking and validation against known conventions such as [http://cfconventions.org/](CF conventions) and [ACDD](http://wiki.esipfed.org/index.php/Attribute_Convention_for_Data_Discovery_1-3), particularly ensuring syntactic and controlled vocabulary checking.
+netCDF-LD also aims to enable consistency checking and validation against known conventions such as [CF conventions] (http://cfconventions.org/)and [ACDD](http://wiki.esipfed.org/index.php/Attribute_Convention_for_Data_Discovery_1-3), particularly ensuring syntactic and controlled vocabulary checking.
 
