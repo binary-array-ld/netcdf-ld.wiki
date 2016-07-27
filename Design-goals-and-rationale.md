@@ -7,7 +7,7 @@
 
 # Rationale
 
-netCDF-LD borrows and adopts *-LD patterns already established for extending existing formats (e.g. [http://json-ld.org/](JSON-LD) and [https://www.w3.org/community/csvw/](CSV-for-the-web) formats). By aligning with these patterns and adopting Linked Data principles, netCDF-LD applications can:
+netCDF-LD borrows and adopts *-LD patterns already established for extending existing formats (e.g. [JSON-LD] (http://json-ld.org/) and [CSV-for-the-web](https://www.w3.org/community/csvw/) formats). By aligning with these patterns and adopting Linked Data principles, netCDF-LD applications can:
 * Take advantage of existing software for processing Linked Data
 * Support more effective data discovery and integration across systems
 * Provides opportunities for reuse of netCDF data more widely
