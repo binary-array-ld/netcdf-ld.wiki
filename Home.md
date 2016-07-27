@@ -1,1 +1,2 @@
-Welcome to the netcdf-ld wiki!
+netCDF is a widely used format to exchange array-oriented scientific data such as grids and time-series. netCDF-LD describes a convention for encoding netCDF based on Linked Data principles allowing for metadata elements, given as string values in
+current netCDF files, to be given as Linked Data objects. This enables netCDF data to be annotated with precise semantics to be used for elements and reference external resources.
