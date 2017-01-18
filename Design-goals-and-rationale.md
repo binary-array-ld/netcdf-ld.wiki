@@ -7,11 +7,11 @@ NetCDF-LD also specifies a syntax for declaring and using prefixes and aliases w
 # Principles
 
 NetCDF-LD:
+
 1. Will follow Linked Data principles.
 2. Shall be 100% compatible with netCDF-4.
 3. Shall have a simple and minimal syntax.
-4. Shall be expressed within netCDF files in such a way that the information is
-understandable without knowledge of Linked Data or RDF.
+4. Shall be expressed within netCDF files in such a way that the information is understandable without knowledge of Linked Data or RDF.
 5. Shall be general purpose and agnostic to conventions.
 
 # Design Goals
