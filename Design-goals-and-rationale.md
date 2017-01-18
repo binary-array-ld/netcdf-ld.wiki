@@ -2,7 +2,7 @@ In its most basic form netCDF–LD is a method of parsing the contents of any ne
 attributes. It makes use of the Binary Array Linked Data (BALD) ontology to express hierarchical file, group, and variable relationships. Attribute names and values are expressed as predicate-object pairs, each having its containing file,
 group, or variable as its subject.
 
-NetCDF-LD also specifies a syntax for declaring and using prefixes and aliases within a netCDF file. (See “Syntax”.) Prefixes and aliases allow the author of a netCDF file to keep the attributes names and values within the file concise and
+NetCDF-LD also specifies a syntax for declaring and using prefixes and aliases within a netCDF file (See [Aliasing](https://github.com/binary-array-ld/netcdf-ld/wiki/netCDF-LD-aliases) and [Prefixes](https://github.com/binary-array-ld/netcdf-ld/wiki/netCDF-LD-prefixing).) Prefixes and aliases allow the author of a netCDF file to keep the attributes names and values within the file concise and
 readable yet produce full URIs in RDF triples parsed from it.
 
 # Principles
